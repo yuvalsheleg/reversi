@@ -83,6 +83,19 @@ fun printBoard() {
     }
 }
 
+fun restartBoard(){
+    for (row in 0..7) {
+        for (column in 0..7) {
+            board[row][column] = ' '
+        }
+    }
+    board[3][3] = 'X'
+    board[4][4] = 'X'
+    board[3][4] = 'O'
+    board[4][3] = 'O'
+    printBoard()
+}
+
 
 fun main() {
     val players = setupGame()
